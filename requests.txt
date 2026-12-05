@@ -1,0 +1,2 @@
+5001|1002|Water Supply|Water Department|in our areas water not supplied |Resolved|1|2026-12-04 11:29
+5002|1001|Streetlights|Electrical Department|our areas streetlights are not properly working|Pending|3|2026-12-04 11:29

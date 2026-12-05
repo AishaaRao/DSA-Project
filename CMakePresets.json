@@ -1,0 +1,25 @@
+
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "ucrt64-qt",
+            "displayName": "MSYS2 UCRT64 Qt 6",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
+                "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/msys64/ucrt64/bin/ninja.exe",
+                "CMAKE_PREFIX_PATH": "C:/msys64/ucrt64",
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "debug",
+            "configurePreset": "ucrt64-qt"
+        }
+    ]
+}
